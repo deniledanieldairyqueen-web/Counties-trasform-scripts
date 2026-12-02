@@ -31,4 +31,9 @@ runtime (`TRANSFORM_SEED` on), with this handler's `address` and `parcel` taking
 
 - Offline: 9/9 tests; lexicon pre-check 19/19 rolled samples; field-inventory diff has no
   class (a)/(b) gaps.
-- Pending: `elephant-cli validate`, `hash`, CAR `validate` and `export-tables` on the samples.
+- Elephant CLI 2.0.0-alpha.0 (build 94db3af) on 20 real samples: 19 valid / 0 invalid /
+  0 transform-failed / 1 dead (source has no record); group validate 19/19, hash 19, CAR
+  validate 0 errors, export-tables OK (22 tables).
+- Oracle runtime pilot: 25/25 parcels ready at 3 s/request, 0 WAF rejections, reconcile gates pass.
+- Capture pace defaults to 3000 ms (`SACRAMENTO_MIN_REQUEST_INTERVAL_MS`); faster paces are unproven
+  over long runs (see findings).
