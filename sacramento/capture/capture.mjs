@@ -13,8 +13,8 @@
 import { buildCaptureFiles } from "./capture-files.mjs";
 import { createPacer, fetchParcel } from "./assessor-api.mjs";
 
-const intervalMs = Number(process.env.SACRAMENTO_MIN_REQUEST_INTERVAL_MS ?? 400);
-const pace = createPacer(Number.isFinite(intervalMs) && intervalMs >= 0 ? intervalMs : 400);
+const intervalMs = Number(process.env.SACRAMENTO_MIN_REQUEST_INTERVAL_MS ?? 3000);
+const pace = createPacer(Number.isFinite(intervalMs) && intervalMs >= 0 ? intervalMs : 3000);
 
 export async function capture(input, ctx) {
   const apn = String(input.source_identifier ?? input.parcel_id);

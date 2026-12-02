@@ -60,8 +60,8 @@ function parseJson(text) {
 /**
  * A global pacer shared by every capture in this process: at most one request per
  * `minIntervalMs`, whatever the Restate concurrency is. Default comes from
- * SACRAMENTO_MIN_REQUEST_INTERVAL_MS (fallback 400 ms ~ 2.5 req/s) until a sustained
- * benchmark proves a higher safe rate.
+ * SACRAMENTO_MIN_REQUEST_INTERVAL_MS (fallback 3000 ms: the pace the pilot ran clean at; 1.5-2 s
+ * passed short benchmarks, 1 s and 0.4 s tripped the F5 WAF) until a sustained benchmark proves more.
  */
 export function createPacer(minIntervalMs) {
   let next = 0;

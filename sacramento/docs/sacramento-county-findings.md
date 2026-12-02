@@ -1,14 +1,11 @@
 # Sacramento County, CA (FIPS 06067) - county findings
 
-Slug `sacramento`. Discovery run 2026-11-30 from a Windows 11 workstation whose egress is
-**Canada (Bell Canada, AS577, Ontario)** - not a US egress. Every probe below is from that
-egress unless stated. Machine-readable catalog: `docs/sacramento-sources.yaml`.
+Slug `sacramento`. Discovery run 2026-11-30 from a workstation with a residential, **non-US**
+egress. Every probe below is from that egress unless stated. Machine-readable catalog: `docs/sacramento-sources.yaml`.
 
 Prior art checked: no Sacramento folder in `elephant-xyz/Counties-trasform-scripts`, no
 `counties/CA/sacramento.json` in Atlas (CA has `los-angeles` and `santa-clara`), no bundled
-transform. `prismteam-ai/oracle-property-intelligence-platform-pipeline-sacramento-ca`
-exists (created 2026-10-24) but holds only an assignment README - no mining. The Asana
-claim could not be checked from this session (no Asana tool). Lexicon county enum already
+transform. Lexicon county enum already
 contains `Sacramento` (elephant-xyz/lexicon#150).
 
 ## 1. Appraiser (Assessor) portal

@@ -3,7 +3,7 @@ state: CA
 slug: sacramento
 fips: "06067"
 snapshot_time: "2026-11-30T23:39:11Z"
-discovery_egress: "Canada (Bell Canada AS577, Ontario) residential; not a US egress"
+discovery_egress: "residential, non-US egress"
 
 parcel:
   canonical_source: assessor_layer
